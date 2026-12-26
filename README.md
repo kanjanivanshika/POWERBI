@@ -1,149 +1,93 @@
-## 🛫SkyTrack – Airline Operations & Flight Delay Intelligence ##
+## 🛫SkyTrack – Airline Operations & Flight Delay Analytics Dashboard
 
-## Project Objective ##
-The objective of this project is to analyze airline flight data and provide meaningful insights into flight operations, airline performance, departure and arrival delays, cancellations, airport efficiency, route performance, delay reasons, and operational trends.
+Project Objective
+The objective of this project is to develop an interactive Power BI dashboard that analyzes airline operations, flight performance, delays, cancellations, passenger activity, and revenue. The dashboard helps monitor airline performance, identify delay patterns, evaluate operational efficiency, and understand revenue trends across airlines, airports, and time periods. It provides meaningful insights to support data-driven decision-making and improve overall airline operations.
 
-The Power BI report will help airline management understand:
-- Total number of flights operated.
-- Airline-wise flight performance.
-- Departure and arrival delay patterns.
-- On-time performance across airlines.
-- Flight cancellations and diversions.
-- Airport-wise operational efficiency.
-- Route-wise flight performance.
-- Delay reasons and their impact.
-- Monthly, weekly, and daily flight trends.
-- Peak hours and high-delay periods.
-- Average flight duration and distance.
-- Operational performance across different airlines and airports.
-  
-The report will help airline management identify operational inefficiencies, understand flight disruption patterns, and make data-driven decisions to improve scheduling and operational performance.
+Dataset Description
+The project uses airline flight data covering flight schedules, airline information, departure and arrival details, delays, cancellations, passenger activity, and revenue-related information.
 
-
-## Page 1 — Airline & Flight Operations Overview ##
-
-## Cards ##
-- Total Flights
-- Total Airlines
-- Total Airports
-- Average Flight Distance (Miles)
-- Total Flights Operated
-  
-## Visuals ##
-1. Flight Distribution by Airline — Bar Chart
-2. Flight Distribution by Month — Line Chart
-3. Flight Distribution by Day of Week — Column Chart
-4. Flight Distribution by Origin Airport — Bar Chart
-5. Airline-wise Flight Operations — Matrix
-6. Flight Distribution by Destination Airport — Bar Chart
-   
-## Slicers ##
-- Airline Name
-- Month
-- Day of Week
-- Origin Airport
-Purpose: Understand overall airline operations, flight distribution, airline activity, and travel patterns across different airports and time periods.
+Dataset Columns
+The dataset includes the following key fields (depending on the available dataset):
+Column               Description
+Flight ID            Unique identifier assigned to each flight
+Airline              Name of the airline operating the flight
+Flight Number        Unique flight number
+Origin Airpor        Airport from which the flight departs
+Destination Airport  Airport where the flight arrives
+Flight Date          Date of the scheduled flight
+Flight Year          Year in which the flight operates
+Flight Month         Month in which the flight operates
+Departure Time       Scheduled or actual departure time
+Arrival Time         Scheduled or actual arrival time
+Departure Delay      Delay recorded during departure
+Arrival Delay        Delay recorded during arrival
+Flight Duration      Total time taken to complete the flight
+Flight Status        Indicates whether a flight was on time, delayed, or cancelled
+Cancellation Status  Indicates whether a flight was cancelled
+Passenger Count      Number of passengers travelling on a flight
+Ticket Price         Price of an individual flight ticket
+Total Revenue        Revenue generated from flight operations
 
 
-## Page 2 — Flight Delay & On-Time Performance Analysis ## 
+Project Overview
+The Power BI report helps airline management understand:
 
-## Cards ##
-- Total Delayed Flights
-- On-Time Flights
-- On-Time Performance %
-- Average Departure Delay (Minutes)
-- Average Arrival Delay (Minutes)
-  
-## Visuals ##
-1. Average Departure Delay by Airline — Bar Chart
-2. Average Arrival Delay by Airline — Bar Chart
-3. Monthly Flight Delay Trends — Line Chart
-4. On-Time vs Delayed Flights — Donut Chart
-5. Delay Distribution by Time of Day — Column Chart
-6. Airline Performance Matrix
+Overall flight operations and airline performance
 
-## Slicers ##
-- Airline Name
-- Month
-- Day of Week
-- Delay Category
-  
-Purpose: Analyze airline punctuality, identify airlines experiencing frequent delays, and understand how departure and arrival delays affect overall flight performance.
+Total flights and flight distribution across airlines
 
-## Page 3 — Airport & Route Performance Analysis ##
+Departure and arrival delay patterns
 
-## Cards ##
-- Total Origin Airports
-- Total Destination Airports
-- Total Routes
-- Average Airport Departure Delay
-- Average Route Arrival Delay
+Flight cancellation trends and performance
 
-## Visuals ##
-1. Airport-wise Average Departure Delay — Bar Chart
-2. Airport-wise Average Arrival Delay — Bar Chart
-3. Top 10 Routes by Flight Volume — Bar Chart
-4. Top 10 Routes with Highest Average Delays — Bar Chart
-5. Flight Distribution by Origin & Destination — Matrix
-6. Airport-wise Flight Activity — Map
-7. Airline-wise Route Performance — Matrix
+Airline-wise operational efficiency
 
-## Slicers ##
-- Origin Airport
-- Destination Airport
-- Airline Name
-- Month
-  
-Purpose: Identify airports and routes experiencing frequent delays, understand flight traffic distribution, and evaluate airport-level operational efficiency.
+Airport-wise flight distribution and performance
 
-## Page 4 — Flight Cancellation & Diversion Analysis ##
+Monthly and yearly flight trends
 
-## Cards ##
-- Total Cancelled Flights
-- Cancellation Rate %
-- Total Diverted Flights
-- Diversion Rate %
-- Total Operated Flights
+Passenger activity and travel patterns
 
-## Visuals ##
-1. Cancelled Flights by Airline — Bar Chart
-2. Cancellation Reasons — Donut Chart
-3. Monthly Cancellation Trends — Line Chart
-4. Cancellation Distribution by Day of Week — Column Chart
-5. Diverted Flights by Airline — Bar Chart
-6. Airline Cancellation Performance — Matrix
-7. Cancellation Reason by Month — Stacked Column Chart
+Revenue generation and financial performance
 
-## Slicers ##
-- Airline Name
-- Month
-- Cancellation Reason
-- Day of Week
+Comparison of airline performance across different routes and time periods
 
-Purpose: Understand cancellation and diversion patterns, identify major disruption factors, and evaluate how cancellations affect airline operations.
+Page 1 — Executive Overview
 
-## Page 5 — Delay Reasons & Operational Efficiency ##
+Cards
 
-## Cards ##
-- Total Weather Delay (Minutes)
-- Total Airline Delay (Minutes)
-- Total Air System Delay (Minutes)
-- Total Late Aircraft Delay (Minutes)
-- Total Security Delay (Minutes)
+Total Flights
 
-## Visuals ##
-1. Flight Delay Reasons Comparison — Stacked Bar Chart
-2. Total Delay Minutes by Airline — Bar Chart
-3. Delay Reasons by Month — Stacked Column Chart
-4. Delay Reasons by Time of Day — Matrix
-5. Average Delay Minutes by Airline — Matrix
-6. Top 10 Airlines with Highest Delay Impact — Bar Chart
-7. Delay Reason Contribution % — Donut Chart
+On-Time Flights
 
-## Slicers ##
-- Airline Name
-- Month
-- Delay Reason
-- Origin Airport
+Delayed Flights
 
-Purpose: Identify the major causes of flight delays, compare their impact across airlines, and help management understand where operational improvements are required.
+Cancelled Flights
+
+On-Time Performance %
+
+Average Departure Delay
+
+Visuals
+
+Flight Distribution by Airline – Clustered Column Chart
+
+Flight Status Distribution – Donut Chart
+
+Monthly Flight Trends – Line Chart
+
+Top 10 Origin Airports by Flights – Bar Chart
+
+Flight Distribution by Destination Airport – Bar Chart
+
+Slicers
+
+Airline Name
+
+Origin Airport
+
+Destination Airport
+
+Flight Year
+
+Purpose: Provide an overall summary of airline operations by analyzing flight volume, flight status, delays, cancellations, and airline performance.
